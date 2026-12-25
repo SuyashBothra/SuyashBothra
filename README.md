@@ -4,9 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=55E6D0&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+in+Progress;Building+Web+Apps+%26+Automation+Tools;Exploring+AI%2C+NLP+%26+RAG" alt="Animated introduction"/>
 
-<a href="mailto:suyashbothra.21@gmail.com"><img src="https://img.shields.io/badge/EMAIL-55E6D0?style=for-the-badge&logo=gmail&logoColor=08111f" alt="Email"/></a>
-<a href="https://github.com/SuyashBothra"><img src="https://img.shields.io/badge/GITHUB-58A6FF?style=for-the-badge&logo=github&logoColor=08111f" alt="GitHub"/></a>
-
 </div>
 
 ---
@@ -92,8 +89,15 @@ DEPLOYMENT    Google Cloud · GitHub Pages · Vercel · Netlify
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SuyashBothra&show_icons=true&hide_border=true&bg_color=080D18&title_color=55E6D0&icon_color=58A6FF&text_color=DCE7F5" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuyashBothra&layout=compact&hide_border=true&bg_color=080D18&title_color=55E6D0&text_color=DCE7F5" height="165" alt="Top languages"/>
+<img
+  src="https://github-stats-extended.vercel.app/api?username=SuyashBothra&show_icons=true&bg_color=080D18&title_color=55E6D0&text_color=C9D1D9&icon_color=58A6FF&border_color=303B52"
+  alt="Suyash's GitHub Stats"
+/>
+
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=SuyashBothra&layout=compact&bg_color=080D18&title_color=55E6D0&text_color=C9D1D9&border_color=303B52"
+  alt="Top Languages"
+/>
 <br/>
 <img src="https://streak-stats.demolab.com?user=SuyashBothra&hide_border=true&background=080D18&ring=55E6D0&fire=FF8E72&currStreakLabel=58A6FF&sideLabels=DCE7F5&dates=91A4BA" width="90%" alt="GitHub streak"/>
 
