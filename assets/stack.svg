@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="82" viewBox="0 0 1100 82">
+<defs><linearGradient id="g"><stop stop-color="#B69CFF" stop-opacity=".3"/><stop offset="1" stop-color="#0B1322" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="5" width="1098" height="72" rx="12" fill="#0B1322" stroke="#B69CFF" stroke-opacity=".5"/>
+<rect x="1" y="5" width="480" height="72" rx="12" fill="url(#g)"/>
+<rect x="22" y="24" width="10" height="34" rx="3" fill="#B69CFF"/>
+<text x="52" y="52" fill="#EAF2FF" font-family="monospace" font-size="26" font-weight="bold" letter-spacing="2">03  /  TECH STACK</text>
+<path d="M790 41 H1050" stroke="#B69CFF" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 8"/>
+<circle cx="1070" cy="41" r="5" fill="#B69CFF"/></svg>
