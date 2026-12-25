@@ -45,12 +45,14 @@ I enjoy building practical digital products — from web applications and automa
 
 **Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,jquery,react,bootstrap,threejs&theme=dark" alt="Frontend stack"/>
-
 **Backend, data & databases**<br/>
 <img src="https://skillicons.dev/icons?i=python,nodejs,flask,django,mysql,sqlite&theme=dark" alt="Backend stack"/>
-
+<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas"/>
+<img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy"/>
+<img src="https://cdn.simpleicons.org/socketdotio/FFFFFF" height="48" alt="WebSockets"/>
 **Tools & platforms**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,gcp,vercel,netlify&theme=dark" alt="Tools"/>
+<img src="https://cdn.simpleicons.org/googledrive/4285F4" height="48" alt="Google Drive"/>
 
 </div>
 
@@ -98,6 +100,7 @@ DEPLOYMENT    Google Cloud · GitHub Pages · Vercel · Netlify
   src="https://github-stats-extended.vercel.app/api/top-langs/?username=SuyashBothra&layout=compact&bg_color=080D18&title_color=55E6D0&text_color=C9D1D9&border_color=303B52"
   alt="Top Languages"
 />
+
 <br/>
 <img src="https://streak-stats.demolab.com?user=SuyashBothra&hide_border=true&background=080D18&ring=55E6D0&fire=FF8E72&currStreakLabel=58A6FF&sideLabels=DCE7F5&dates=91A4BA" width="90%" alt="GitHub streak"/>
 
